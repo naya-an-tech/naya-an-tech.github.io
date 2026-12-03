@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="ko">
+<title>Ayaan(NaYa) Tech Blog</title><subtitle>마주한 문제를 하나씩 풀며 세상을 배웁니다. 해결 과정에서 발견한 답과 새로운 질문을 기록하는 Problem Solver의 삶.</subtitle>
+<id>https://naya-an-tech.github.io/</id><link href="https://naya-an-tech.github.io/" rel="alternate"/>
+<link href="https://naya-an-tech.github.io/atom.xml" rel="self" type="application/atom+xml"/>
+<updated>2022-09-16T14:00:00.000Z</updated><author><name>GiCheon Seong(Ayaan)</name><uri>https://naya-an-tech.github.io/profile</uri></author>
+<entry><title>Hello QWER 👋</title><link href="https://naya-an-tech.github.io/hello-QWER"/><id>https://naya-an-tech.github.io/hello-QWER</id>
+<updated>2022-09-16T14:00:00.000Z</updated><published>2022-09-16T14:00:00.000Z</published>
+<summary>Start using QWER - Simply Awesome Blog Starter. Built using SvelteKit and Love.</summary>
+<category term="Hello World"/><category term="QWER"/></entry>
+<entry><title>Quick Start</title><link href="https://naya-an-tech.github.io/quick-start"/><id>https://naya-an-tech.github.io/quick-start</id>
+<updated>2022-09-15T13:00:00.000Z</updated><published>2022-08-07T16:00:00.000Z</published>
+<summary>Demonstrates basics of QWER - Simply Awesome Blog Starter. Built using SvelteKit and Love.</summary>
+<category term="QWER"/></entry>
+</feed>

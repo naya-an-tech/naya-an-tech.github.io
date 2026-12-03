@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel>
+<title>Ayaan(NaYa) Tech Blog</title><description>마주한 문제를 하나씩 풀며 세상을 배웁니다. 해결 과정에서 발견한 답과 새로운 질문을 기록하는 Problem Solver의 삶.</description>
+<link>https://naya-an-tech.github.io/</link><language>ko</language>
+<atom:link href="https://naya-an-tech.github.io/rss.xml" rel="self" type="application/rss+xml"/>
+<lastBuildDate>Fri, 16 Sep 2022 14:00:00 GMT</lastBuildDate>
+<item><title>Hello QWER 👋</title><description>Start using QWER - Simply Awesome Blog Starter. Built using SvelteKit and Love.</description>
+<link>https://naya-an-tech.github.io/hello-QWER</link><guid isPermaLink="true">https://naya-an-tech.github.io/hello-QWER</guid>
+<pubDate>Fri, 16 Sep 2022 14:00:00 GMT</pubDate>
+<category>Hello World</category><category>QWER</category></item>
+<item><title>Quick Start</title><description>Demonstrates basics of QWER - Simply Awesome Blog Starter. Built using SvelteKit and Love.</description>
+<link>https://naya-an-tech.github.io/quick-start</link><guid isPermaLink="true">https://naya-an-tech.github.io/quick-start</guid>
+<pubDate>Sun, 07 Aug 2022 16:00:00 GMT</pubDate>
+<category>QWER</category></item>
+<item><title>[TIL] 오늘 배운 것을 정리해보자.</title><description>오늘 배운 것을 정리해보자.</description>
+<link>https://naya-an-tech.github.io/TIL</link><guid isPermaLink="true">https://naya-an-tech.github.io/TIL</guid>
+
+</item>
+<item><title>GPT와 함께 찾아본 디팬던시 코드 배포 자동화</title><description>gpt로 코드 디팬던시를 관리해보자</description>
+<link>https://naya-an-tech.github.io/dependency-code-deploy-automation-with-gpt</link><guid isPermaLink="true">https://naya-an-tech.github.io/dependency-code-deploy-automation-with-gpt</guid>
+
+<category>GPT</category><category>cleancode</category><category>code depandency</category><category>CI/CD</category><category>mono repo</category></item>
+<item><title>기존 DB table을 model.py로 쉽게 만드는 방법</title><description>sqlacodegen 으로 기존 db의 table을 model.py로 추출해보자</description>
+<link>https://naya-an-tech.github.io/easy-database-to-model-conversion</link><guid isPermaLink="true">https://naya-an-tech.github.io/easy-database-to-model-conversion</guid>
+
+<category>database</category><category>alembic</category><category>sqlacodegen</category><category>sqlalchemy</category><category>python</category><category>model</category><category>postgresql</category></item>
+<item><title>[Elasticsearch] elasticsearch dsl 파이썬 예제 - 연결, 색인</title><description>(엘라스틱서치) elasticsearch dsl 예제 - 연결, 색인 튜토리얼</description>
+<link>https://naya-an-tech.github.io/es-dsl-tutorial-connection-index</link><guid isPermaLink="true">https://naya-an-tech.github.io/es-dsl-tutorial-connection-index</guid>
+
+<category>elasticsearch</category><category>tutorial</category><category>python</category><category>elasticsearch-dsl</category></item>
+<item><title>[GitOps] git action local 환경 구축 (with act)</title><description>act를 활용하여 로컬 gitflow 테스트 환경 구축</description>
+<link>https://naya-an-tech.github.io/gitops-local-setting-with-act</link><guid isPermaLink="true">https://naya-an-tech.github.io/gitops-local-setting-with-act</guid>
+
+<category>gitops</category><category>k8s</category><category>act</category><category>local-setting</category><category>environment</category><category>깃옵스</category><category>로컬환경구축</category></item>
+<item><title>mac 정보 확인하기</title><description>mac 정보를 확인해보자</description>
+<link>https://naya-an-tech.github.io/how-to-get-mac-info-with-command</link><guid isPermaLink="true">https://naya-an-tech.github.io/how-to-get-mac-info-with-command</guid>
+
+<category>mac</category><category>m3mac</category><category>macbook</category><category>local-setting</category><category>command</category><category>mac-info</category><category>macbook-info</category><category>m3-macbook-info</category></item>
+<item><title>giscus 댓글 기능</title><description>giscus를 활용핫 댓글 기능 만들기</description>
+<link>https://naya-an-tech.github.io/how-to-set-giscus-to-github-page</link><guid isPermaLink="true">https://naya-an-tech.github.io/how-to-set-giscus-to-github-page</guid>
+
+<category>blog</category><category>free-comment</category><category>giscus</category></item>
+<item><title>poetry 의존성 라이브러리 업그레이드</title><description>poetry 의존성 라이브러리 업그레이드</description>
+<link>https://naya-an-tech.github.io/poetry-library-upgrade</link><guid isPermaLink="true">https://naya-an-tech.github.io/poetry-library-upgrade</guid>
+
+<category>poetry</category><category>library</category><category>python</category><category>파이썬</category><category>라이브러리</category></item>
+<item><title>ssh 수동복사 권한 설정</title><description>ssh 접근키 권한설정</description>
+<link>https://naya-an-tech.github.io/setting-ssh-file-permission</link><guid isPermaLink="true">https://naya-an-tech.github.io/setting-ssh-file-permission</guid>
+
+<category>ubuntu</category><category>mac</category><category>ssh</category></item>
+<item><title>old server ssh 접근 제한</title><description>레거시 서버 ssh 접근 실패 케이스</description>
+<link>https://naya-an-tech.github.io/ssh-connection-fail-on-m3-mac</link><guid isPermaLink="true">https://naya-an-tech.github.io/ssh-connection-fail-on-m3-mac</guid>
+
+<category>ssh</category><category>ssh-rsa</category><category>m3mac</category><category>macbook</category><category>맥북</category><category>ssh애러</category><category>ssh접속실패</category></item>
+<item><title>[GA4] 데모 페이지 맛보기</title><description>데모 페이지 맛보기</description>
+<link>https://naya-an-tech.github.io/study-ga4-demo-page</link><guid isPermaLink="true">https://naya-an-tech.github.io/study-ga4-demo-page</guid>
+
+<category>ga4</category><category>google-ad</category></item>
+<item><title>[SvelteKit] 데이터 load 최적화 해보기</title><description>데이터 load를 제대로 알아보자.</description>
+<link>https://naya-an-tech.github.io/sveltekit-load-data-optimization</link><guid isPermaLink="true">https://naya-an-tech.github.io/sveltekit-load-data-optimization</guid>
+
+<category>svelte</category><category>sveltekit</category><category>스벨트</category><category>스벨트킷</category><category>data load</category><category>CSR</category><category>SSR</category><category>page.server.js</category><category>page.js</category></item>
+<item><title>운영중인 데이터베이스 alembic 적용 시켜보기</title><description>운영되고있는 DB에 alembic을 적용시켜보자</description>
+<link>https://naya-an-tech.github.io/use-alembic-to-already-operation-db</link><guid isPermaLink="true">https://naya-an-tech.github.io/use-alembic-to-already-operation-db</guid>
+
+<category>python</category><category>database</category><category>db</category><category>alembic</category><category>dbmigration</category><category>디비마이그레이션</category><category>파이썬</category></item>
+<item><title>[vscode] 등록된 소스제어 공급자가 없습니다.</title><description>vscode에서 소스제어 공급자를 찾을수없을 때</description>
+<link>https://naya-an-tech.github.io/vscode-not-found-git</link><guid isPermaLink="true">https://naya-an-tech.github.io/vscode-not-found-git</guid>
+
+<category>vscode</category><category>git</category></item>
+</channel></rss>

@@ -1,0 +1,1 @@
+import{a as e,o as t}from"../nodes/3.BosUhabe.js";export{e as default,t as metadata};
