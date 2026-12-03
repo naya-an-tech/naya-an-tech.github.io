@@ -1,0 +1,1 @@
+import{M as e,N as t,O as n,b as r,bt as i,dt as a,et as o,k as s,mt as c,pt as l,xt as u}from"./DTILTDXd.js";import"./xihTtKlq.js";d[i]=`src/mdsvex.svelte`;function d(i,f){n(new.target),c(f,!0,d);var p={...s()},m=t(),h=o(m);return a(()=>r(h,()=>f.children??u),`render`,d,5,0),e(i,m),l(p)}export{d as t};
