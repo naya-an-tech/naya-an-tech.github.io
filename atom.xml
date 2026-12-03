@@ -4,10 +4,30 @@
 <id>https://naya-an-tech.github.io/</id><link href="https://naya-an-tech.github.io/" rel="alternate"/>
 <link href="https://naya-an-tech.github.io/atom.xml" rel="self" type="application/atom+xml"/>
 <updated>2026-12-04T00:00:00.000Z</updated><author><name>GiCheon Seong(Ayaan)</name><uri>https://naya-an-tech.github.io/profile</uri></author>
+<entry><title>아토믹 시스템</title><link href="https://naya-an-tech.github.io/atomic-design-component-boundaries"/><id>https://naya-an-tech.github.io/atomic-design-component-boundaries</id>
+<updated>2026-12-04T00:00:00.000Z</updated><published>2026-12-04T00:00:00.000Z</published>
+<summary>Atomic Design은 atoms, molecules, organisms, templates, pages를 함께 생각하는 방법이다. 다섯 폴더를 만드는 것만으로 설계가 완성되는 것은 아니다. 실제 화면의 반복과 변경 이유를 기준으로 컴포넌트 경계를 정한다.</summary>
+</entry>
 <entry><title>Driver.js로 원고 편집기에 두 단계 사용 안내 붙이기</title><link href="https://naya-an-tech.github.io/driver-js-editor-onboarding"/><id>https://naya-an-tech.github.io/driver-js-editor-onboarding</id>
 <updated>2026-12-04T00:00:00.000Z</updated><published>2026-12-04T00:00:00.000Z</published>
 <summary>HTML 한 파일에서 제목 입력과 저장 버튼을 차례로 강조하고, 같은 투어를 기존 앱에 연결하는 방법.</summary>
 <category term="JavaScript"/><category term="Driver.js"/><category term="온보딩"/></entry>
+<entry><title>Open Lovable로 빵집 홈페이지 만들기: 참고 URL에서 React 초안까지</title><link href="https://naya-an-tech.github.io/open-lovable-shop-website"/><id>https://naya-an-tech.github.io/open-lovable-shop-website</id>
+<updated>2026-12-04T00:00:00.000Z</updated><published>2026-12-04T00:00:00.000Z</published>
+<summary>참고 페이지를 읽고 React 코드를 생성하는 흐름, 로컬 설치와 API 설정, 단체 주문 문의를 실제 업무에 연결하는 방법.</summary>
+<category term="React"/><category term="Open Lovable"/><category term="Firecrawl"/><category term="업무자동화"/></entry>
+<entry><title>[SEO 최적화] 크롤링봇 이해하기</title><link href="https://naya-an-tech.github.io/robots-crawling-indexing-basics"/><id>https://naya-an-tech.github.io/robots-crawling-indexing-basics</id>
+<updated>2026-12-04T00:00:00.000Z</updated><published>2026-12-04T00:00:00.000Z</published>
+<summary>크롤러가 URL을 방문하는 것과 검색 결과에 문서를 싣는 것은 서로 다른 단계다. robots.txt를 차단 목록처럼만 이해하면 색인에서 빠질 것이라는 잘못된 기대가 생긴다.</summary>
+</entry>
+<entry><title>서버드리븐 UI 캐싱 전략</title><link href="https://naya-an-tech.github.io/server-driven-ui-http-cache"/><id>https://naya-an-tech.github.io/server-driven-ui-http-cache</id>
+<updated>2026-12-04T00:00:00.000Z</updated><published>2026-12-04T00:00:00.000Z</published>
+<summary>서버가 내려주는 UI 스키마는 변경 빈도가 낮아 캐시의 효과가 크다. 하지만 사용자별 응답을 공용 캐시에 섞으면 다른 사용자의 화면이나 권한 정보가 노출될 수 있다. 먼저 응답이 공용인지 개인용인지 구분하고 캐시 키를 정의한다.</summary>
+</entry>
+<entry><title>[Linux] 우분투에서 lvm 볼륨 확장</title><link href="https://naya-an-tech.github.io/ubuntu-lvm-volume-expansion"/><id>https://naya-an-tech.github.io/ubuntu-lvm-volume-expansion</id>
+<updated>2026-12-04T00:00:00.000Z</updated><published>2026-12-04T00:00:00.000Z</published>
+<summary>디스크 용량을 늘려도 파일시스템이 자동으로 커지는 것은 아니다. 물리 디스크와 파티션, PV, VG, LV, 파일시스템 중 어디에 여유 공간이 있는지 먼저 확인한다. 기존 PV 확장과 새 디스크 추가는 서로 다른 작업이다.</summary>
+</entry>
 <entry><title>Hello QWER 👋</title><link href="https://naya-an-tech.github.io/hello-QWER"/><id>https://naya-an-tech.github.io/hello-QWER</id>
 <updated>2022-09-16T14:00:00.000Z</updated><published>2022-09-16T14:00:00.000Z</published>
 <summary>Start using QWER - Simply Awesome Blog Starter. Built using SvelteKit and Love.</summary>

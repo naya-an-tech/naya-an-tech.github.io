@@ -4,10 +4,30 @@
 <link>https://naya-an-tech.github.io/</link><language>ko</language>
 <atom:link href="https://naya-an-tech.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Fri, 04 Dec 2026 00:00:00 GMT</lastBuildDate>
+<item><title>아토믹 시스템</title><description>Atomic Design은 atoms, molecules, organisms, templates, pages를 함께 생각하는 방법이다. 다섯 폴더를 만드는 것만으로 설계가 완성되는 것은 아니다. 실제 화면의 반복과 변경 이유를 기준으로 컴포넌트 경계를 정한다.</description>
+<link>https://naya-an-tech.github.io/atomic-design-component-boundaries</link><guid isPermaLink="true">https://naya-an-tech.github.io/atomic-design-component-boundaries</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item><title>Driver.js로 원고 편집기에 두 단계 사용 안내 붙이기</title><description>HTML 한 파일에서 제목 입력과 저장 버튼을 차례로 강조하고, 같은 투어를 기존 앱에 연결하는 방법.</description>
 <link>https://naya-an-tech.github.io/driver-js-editor-onboarding</link><guid isPermaLink="true">https://naya-an-tech.github.io/driver-js-editor-onboarding</guid>
 <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
 <category>JavaScript</category><category>Driver.js</category><category>온보딩</category></item>
+<item><title>Open Lovable로 빵집 홈페이지 만들기: 참고 URL에서 React 초안까지</title><description>참고 페이지를 읽고 React 코드를 생성하는 흐름, 로컬 설치와 API 설정, 단체 주문 문의를 실제 업무에 연결하는 방법.</description>
+<link>https://naya-an-tech.github.io/open-lovable-shop-website</link><guid isPermaLink="true">https://naya-an-tech.github.io/open-lovable-shop-website</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+<category>React</category><category>Open Lovable</category><category>Firecrawl</category><category>업무자동화</category></item>
+<item><title>[SEO 최적화] 크롤링봇 이해하기</title><description>크롤러가 URL을 방문하는 것과 검색 결과에 문서를 싣는 것은 서로 다른 단계다. robots.txt를 차단 목록처럼만 이해하면 색인에서 빠질 것이라는 잘못된 기대가 생긴다.</description>
+<link>https://naya-an-tech.github.io/robots-crawling-indexing-basics</link><guid isPermaLink="true">https://naya-an-tech.github.io/robots-crawling-indexing-basics</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item><title>서버드리븐 UI 캐싱 전략</title><description>서버가 내려주는 UI 스키마는 변경 빈도가 낮아 캐시의 효과가 크다. 하지만 사용자별 응답을 공용 캐시에 섞으면 다른 사용자의 화면이나 권한 정보가 노출될 수 있다. 먼저 응답이 공용인지 개인용인지 구분하고 캐시 키를 정의한다.</description>
+<link>https://naya-an-tech.github.io/server-driven-ui-http-cache</link><guid isPermaLink="true">https://naya-an-tech.github.io/server-driven-ui-http-cache</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+</item>
+<item><title>[Linux] 우분투에서 lvm 볼륨 확장</title><description>디스크 용량을 늘려도 파일시스템이 자동으로 커지는 것은 아니다. 물리 디스크와 파티션, PV, VG, LV, 파일시스템 중 어디에 여유 공간이 있는지 먼저 확인한다. 기존 PV 확장과 새 디스크 추가는 서로 다른 작업이다.</description>
+<link>https://naya-an-tech.github.io/ubuntu-lvm-volume-expansion</link><guid isPermaLink="true">https://naya-an-tech.github.io/ubuntu-lvm-volume-expansion</guid>
+<pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+</item>
 <item><title>Hello QWER 👋</title><description>Start using QWER - Simply Awesome Blog Starter. Built using SvelteKit and Love.</description>
 <link>https://naya-an-tech.github.io/hello-QWER</link><guid isPermaLink="true">https://naya-an-tech.github.io/hello-QWER</guid>
 <pubDate>Fri, 16 Sep 2022 14:00:00 GMT</pubDate>
