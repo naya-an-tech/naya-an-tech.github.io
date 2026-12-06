@@ -14,6 +14,7 @@
 - [Sitemap](https://naya-an-tech.github.io/sitemap.xml)
 
 ## 글
+- [예약을 취소하면 어떤 버튼이 사라져야 할까? Mermaid로 그리는 예약 흐름](https://naya-an-tech.github.io/mermaid-booking-workflow): 예약 상태 전이 하나로 다음 작업 버튼과 Mermaid 흐름도를 만들고, 취소 문의를 처리하는 과정을 직접 확인한다.
 - [매달 만드는 엑셀, 어디부터 자동화할까요?](https://naya-an-tech.github.io/web-table-to-excel): 기존 정산표를 분석하고 웹에서 검증한 행과 합계를 엑셀로 저장하는 방법.
 - [아토믹 시스템](https://naya-an-tech.github.io/atomic-design-component-boundaries): Atomic Design은 atoms, molecules, organisms, templates, pages를 함께 생각하는 방법이다. 다섯 폴더를 만드는 것만으로 설계가 완성되는 것은 아니다. 실제 화면의 반복과 변경 이유를 기준으로 컴포넌트 경계를 정한다.
 - [Driver.js로 원고 편집기에 두 단계 사용 안내 붙이기](https://naya-an-tech.github.io/driver-js-editor-onboarding): HTML 한 파일에서 제목 입력과 저장 버튼을 차례로 강조하고, 같은 투어를 기존 앱에 연결하는 방법.
