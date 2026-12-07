@@ -1,0 +1,1 @@
+import{at as e,it as t}from"../chunks/BOqPyOxg.js";import"../chunks/xihTtKlq.js";import{t as n}from"../chunks/B_j2XpzY.js";function r(r,i){e(i,!0),n(r,{get posts(){return i.data.posts}}),t()}export{r as component};

@@ -5,7 +5,7 @@
 <link href="https://naya-an-tech.github.io/atom.xml" rel="self" type="application/atom+xml"/>
 <updated>2026-12-07T04:26:00.000Z</updated><author><name>GiCheon Seong(Ayaan)</name><uri>https://naya-an-tech.github.io/profile</uri></author>
 <entry><title>검색 결과는 두 건인데 별점은 몇 개일까? Elasticsearch 검색과 집계</title><link href="https://naya-an-tech.github.io/es-dsl-tutorial-search-aggregation"/><id>https://naya-an-tech.github.io/es-dsl-tutorial-search-aggregation</id>
-<updated>2026-12-07T04:26:00.000Z</updated><published>2026-12-07T00:00:00.000Z</published>
+<updated>2026-12-07T00:00:00.000Z</updated><published>2026-12-07T00:00:00.000Z</published>
 <summary>상품 세 건으로 검색 결과 수, 페이지 크기, 별점 버킷의 범위를 구분한다.</summary>
 <category term="elasticsearch"/><category term="elasticsearch-dsl"/><category term="python"/><category term="tutorial"/></entry>
 <entry><title>예약을 취소하면 어떤 버튼이 사라져야 할까? Mermaid로 그리는 예약 흐름</title><link href="https://naya-an-tech.github.io/mermaid-booking-workflow"/><id>https://naya-an-tech.github.io/mermaid-booking-workflow</id>
