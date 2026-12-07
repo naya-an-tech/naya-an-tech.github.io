@@ -3,11 +3,19 @@
 <title>Ayaan(NaYa) Tech Blog</title><subtitle>마주한 문제를 하나씩 풀며 세상을 배웁니다. 해결 과정에서 발견한 답과 새로운 질문을 기록하는 Problem Solver의 삶.</subtitle>
 <id>https://naya-an-tech.github.io/</id><link href="https://naya-an-tech.github.io/" rel="alternate"/>
 <link href="https://naya-an-tech.github.io/atom.xml" rel="self" type="application/atom+xml"/>
-<updated>2026-12-07T00:00:00.000Z</updated><author><name>GiCheon Seong(Ayaan)</name><uri>https://naya-an-tech.github.io/profile</uri></author>
+<updated>2026-12-07T04:26:00.000Z</updated><author><name>GiCheon Seong(Ayaan)</name><uri>https://naya-an-tech.github.io/profile</uri></author>
+<entry><title>검색 결과는 두 건인데 별점은 몇 개일까? Elasticsearch 검색과 집계</title><link href="https://naya-an-tech.github.io/es-dsl-tutorial-search-aggregation"/><id>https://naya-an-tech.github.io/es-dsl-tutorial-search-aggregation</id>
+<updated>2026-12-07T04:26:00.000Z</updated><published>2026-12-07T00:00:00.000Z</published>
+<summary>상품 세 건으로 검색 결과 수, 페이지 크기, 별점 버킷의 범위를 구분한다.</summary>
+<category term="elasticsearch"/><category term="elasticsearch-dsl"/><category term="python"/><category term="tutorial"/></entry>
 <entry><title>예약을 취소하면 어떤 버튼이 사라져야 할까? Mermaid로 그리는 예약 흐름</title><link href="https://naya-an-tech.github.io/mermaid-booking-workflow"/><id>https://naya-an-tech.github.io/mermaid-booking-workflow</id>
 <updated>2026-12-07T00:00:00.000Z</updated><published>2026-12-07T00:00:00.000Z</published>
 <summary>예약 상태 전이 하나로 다음 작업 버튼과 Mermaid 흐름도를 만들고, 취소 문의를 처리하는 과정을 직접 확인한다.</summary>
 <category term="Mermaid"/><category term="JavaScript"/><category term="서비스 운영"/></entry>
+<entry><title>주문 두 건이 세 건이 됐다면? pandas merge로 정산표 검산하기</title><link href="https://naya-an-tech.github.io/pandas-merge-validation"/><id>https://naya-an-tech.github.io/pandas-merge-validation</id>
+<updated>2026-12-07T04:26:00.000Z</updated><published>2026-12-07T00:00:00.000Z</published>
+<summary>고객 등급을 붙인 뒤 합계가 5만 원에서 8만 원이 되는 사례로 병합 관계와 미매칭 검사를 재현한다.</summary>
+<category term="python"/><category term="pandas"/><category term="데이터 검증"/><category term="정산"/></entry>
 <entry><title>매달 만드는 엑셀, 어디부터 자동화할까요?</title><link href="https://naya-an-tech.github.io/web-table-to-excel"/><id>https://naya-an-tech.github.io/web-table-to-excel</id>
 <updated>2026-12-07T00:00:00.000Z</updated><published>2026-12-07T00:00:00.000Z</published>
 <summary>기존 정산표를 분석하고 웹에서 검증한 행과 합계를 엑셀로 저장하는 방법.</summary>
