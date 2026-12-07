@@ -4,6 +4,14 @@
 <link>https://naya-an-tech.github.io/</link><language>ko</language>
 <atom:link href="https://naya-an-tech.github.io/rss.xml" rel="self" type="application/rss+xml"/>
 <lastBuildDate>Mon, 07 Dec 2026 04:26:00 GMT</lastBuildDate>
+<item><title>고객이 공유한 상품 링크, 앱과 웹에서 같은 상품 열기</title><description>상품 링크를 탭한 고객이 같은 상세 화면에 도착하는지 앱 설치 여부와 도메인 연결 상태별로 확인한다.</description>
+<link>https://naya-an-tech.github.io/app-links-product-deep-linking</link><guid isPermaLink="true">https://naya-an-tech.github.io/app-links-product-deep-linking</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+<category>딥링크</category><category>Android App Links</category><category>iOS Universal Links</category><category>JavaScript</category></item>
+<item><title>안내 문구 한 줄을 바꿨는데 왜 npm ci가 다시 돌까?</title><description>안내 문구만 수정한 빌드의 로그를 읽어 의존성 설치 캐시가 유지되는 경계를 찾는다.</description>
+<link>https://naya-an-tech.github.io/docker-build-cache-optimization</link><guid isPermaLink="true">https://naya-an-tech.github.io/docker-build-cache-optimization</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+<category>Docker</category><category>BuildKit</category><category>빌드 캐시</category><category>CI/CD</category></item>
 <item><title>검색 결과는 두 건인데 별점은 몇 개일까? Elasticsearch 검색과 집계</title><description>상품 세 건으로 검색 결과 수, 페이지 크기, 별점 버킷의 범위를 구분한다.</description>
 <link>https://naya-an-tech.github.io/es-dsl-tutorial-search-aggregation</link><guid isPermaLink="true">https://naya-an-tech.github.io/es-dsl-tutorial-search-aggregation</guid>
 <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
@@ -16,6 +24,10 @@
 <link>https://naya-an-tech.github.io/pandas-merge-validation</link><guid isPermaLink="true">https://naya-an-tech.github.io/pandas-merge-validation</guid>
 <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
 <category>python</category><category>pandas</category><category>데이터 검증</category><category>정산</category></item>
+<item><title>내 컴퓨터에서는 되는데 CI에서는 깨질 때, uv로 환경 맞추기</title><description>uv.lock과 잠금 검증으로 개발 환경과 CI의 패키지 선택을 맞추고 Poetry 전환 판단 기준을 정한다.</description>
+<link>https://naya-an-tech.github.io/uv-lock-python-environments</link><guid isPermaLink="true">https://naya-an-tech.github.io/uv-lock-python-environments</guid>
+<pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+<category>python</category><category>uv</category><category>poetry</category><category>CI/CD</category></item>
 <item><title>매달 만드는 엑셀, 어디부터 자동화할까요?</title><description>기존 정산표를 분석하고 웹에서 검증한 행과 합계를 엑셀로 저장하는 방법.</description>
 <link>https://naya-an-tech.github.io/web-table-to-excel</link><guid isPermaLink="true">https://naya-an-tech.github.io/web-table-to-excel</guid>
 <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>

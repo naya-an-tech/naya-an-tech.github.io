@@ -1,0 +1,1 @@
+import{O as e,bt as t,dt as n,k as r,mt as i,pt as a}from"../chunks/DTILTDXd.js";import"../chunks/xihTtKlq.js";import{t as o}from"../chunks/aYlj38jZ.js";s[t]=`src/routes/TIL/+page.svelte`;function s(t,c){e(new.target),i(c,!0,s);var l={...r()};return n(()=>o(t,{get posts(){return c.data.posts}}),`component`,s,6,0,{componentTag:`TILCollection`}),a(l)}export{s as component};

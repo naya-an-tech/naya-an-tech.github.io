@@ -4,6 +4,14 @@
 <id>https://naya-an-tech.github.io/</id><link href="https://naya-an-tech.github.io/" rel="alternate"/>
 <link href="https://naya-an-tech.github.io/atom.xml" rel="self" type="application/atom+xml"/>
 <updated>2026-12-07T04:26:00.000Z</updated><author><name>GiCheon Seong(Ayaan)</name><uri>https://naya-an-tech.github.io/profile</uri></author>
+<entry><title>고객이 공유한 상품 링크, 앱과 웹에서 같은 상품 열기</title><link href="https://naya-an-tech.github.io/app-links-product-deep-linking"/><id>https://naya-an-tech.github.io/app-links-product-deep-linking</id>
+<updated>2026-12-07T04:12:00.000Z</updated><published>2026-12-07T00:00:00.000Z</published>
+<summary>상품 링크를 탭한 고객이 같은 상세 화면에 도착하는지 앱 설치 여부와 도메인 연결 상태별로 확인한다.</summary>
+<category term="딥링크"/><category term="Android App Links"/><category term="iOS Universal Links"/><category term="JavaScript"/></entry>
+<entry><title>안내 문구 한 줄을 바꿨는데 왜 npm ci가 다시 돌까?</title><link href="https://naya-an-tech.github.io/docker-build-cache-optimization"/><id>https://naya-an-tech.github.io/docker-build-cache-optimization</id>
+<updated>2026-12-07T04:12:00.000Z</updated><published>2026-12-07T00:00:00.000Z</published>
+<summary>안내 문구만 수정한 빌드의 로그를 읽어 의존성 설치 캐시가 유지되는 경계를 찾는다.</summary>
+<category term="Docker"/><category term="BuildKit"/><category term="빌드 캐시"/><category term="CI/CD"/></entry>
 <entry><title>검색 결과는 두 건인데 별점은 몇 개일까? Elasticsearch 검색과 집계</title><link href="https://naya-an-tech.github.io/es-dsl-tutorial-search-aggregation"/><id>https://naya-an-tech.github.io/es-dsl-tutorial-search-aggregation</id>
 <updated>2026-12-07T00:00:00.000Z</updated><published>2026-12-07T00:00:00.000Z</published>
 <summary>상품 세 건으로 검색 결과 수, 페이지 크기, 별점 버킷의 범위를 구분한다.</summary>
@@ -16,6 +24,10 @@
 <updated>2026-12-07T04:26:00.000Z</updated><published>2026-12-07T00:00:00.000Z</published>
 <summary>고객 등급을 붙인 뒤 합계가 5만 원에서 8만 원이 되는 사례로 병합 관계와 미매칭 검사를 재현한다.</summary>
 <category term="python"/><category term="pandas"/><category term="데이터 검증"/><category term="정산"/></entry>
+<entry><title>내 컴퓨터에서는 되는데 CI에서는 깨질 때, uv로 환경 맞추기</title><link href="https://naya-an-tech.github.io/uv-lock-python-environments"/><id>https://naya-an-tech.github.io/uv-lock-python-environments</id>
+<updated>2026-12-07T04:12:00.000Z</updated><published>2026-12-07T00:00:00.000Z</published>
+<summary>uv.lock과 잠금 검증으로 개발 환경과 CI의 패키지 선택을 맞추고 Poetry 전환 판단 기준을 정한다.</summary>
+<category term="python"/><category term="uv"/><category term="poetry"/><category term="CI/CD"/></entry>
 <entry><title>매달 만드는 엑셀, 어디부터 자동화할까요?</title><link href="https://naya-an-tech.github.io/web-table-to-excel"/><id>https://naya-an-tech.github.io/web-table-to-excel</id>
 <updated>2026-12-07T00:00:00.000Z</updated><published>2026-12-07T00:00:00.000Z</published>
 <summary>기존 정산표를 분석하고 웹에서 검증한 행과 합계를 엑셀로 저장하는 방법.</summary>

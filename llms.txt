@@ -14,9 +14,12 @@
 - [Sitemap](https://naya-an-tech.github.io/sitemap.xml)
 
 ## 글
+- [고객이 공유한 상품 링크, 앱과 웹에서 같은 상품 열기](https://naya-an-tech.github.io/app-links-product-deep-linking): 상품 링크를 탭한 고객이 같은 상세 화면에 도착하는지 앱 설치 여부와 도메인 연결 상태별로 확인한다.
+- [안내 문구 한 줄을 바꿨는데 왜 npm ci가 다시 돌까?](https://naya-an-tech.github.io/docker-build-cache-optimization): 안내 문구만 수정한 빌드의 로그를 읽어 의존성 설치 캐시가 유지되는 경계를 찾는다.
 - [검색 결과는 두 건인데 별점은 몇 개일까? Elasticsearch 검색과 집계](https://naya-an-tech.github.io/es-dsl-tutorial-search-aggregation): 상품 세 건으로 검색 결과 수, 페이지 크기, 별점 버킷의 범위를 구분한다.
 - [예약을 취소하면 어떤 버튼이 사라져야 할까? Mermaid로 그리는 예약 흐름](https://naya-an-tech.github.io/mermaid-booking-workflow): 예약 상태 전이 하나로 다음 작업 버튼과 Mermaid 흐름도를 만들고, 취소 문의를 처리하는 과정을 직접 확인한다.
 - [주문 두 건이 세 건이 됐다면? pandas merge로 정산표 검산하기](https://naya-an-tech.github.io/pandas-merge-validation): 고객 등급을 붙인 뒤 합계가 5만 원에서 8만 원이 되는 사례로 병합 관계와 미매칭 검사를 재현한다.
+- [내 컴퓨터에서는 되는데 CI에서는 깨질 때, uv로 환경 맞추기](https://naya-an-tech.github.io/uv-lock-python-environments): uv.lock과 잠금 검증으로 개발 환경과 CI의 패키지 선택을 맞추고 Poetry 전환 판단 기준을 정한다.
 - [매달 만드는 엑셀, 어디부터 자동화할까요?](https://naya-an-tech.github.io/web-table-to-excel): 기존 정산표를 분석하고 웹에서 검증한 행과 합계를 엑셀로 저장하는 방법.
 - [아토믹 시스템](https://naya-an-tech.github.io/atomic-design-component-boundaries): Atomic Design은 atoms, molecules, organisms, templates, pages를 함께 생각하는 방법이다. 다섯 폴더를 만드는 것만으로 설계가 완성되는 것은 아니다. 실제 화면의 반복과 변경 이유를 기준으로 컴포넌트 경계를 정한다.
 - [Driver.js로 원고 편집기에 두 단계 사용 안내 붙이기](https://naya-an-tech.github.io/driver-js-editor-onboarding): HTML 한 파일에서 제목 입력과 저장 버튼을 차례로 강조하고, 같은 투어를 기존 앱에 연결하는 방법.
