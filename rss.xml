@@ -3,7 +3,7 @@
 <title>Ayaan(NaYa) Tech Blog</title><description>마주한 문제를 하나씩 풀며 세상을 배웁니다. 해결 과정에서 발견한 답과 새로운 질문을 기록하는 Problem Solver의 삶.</description>
 <link>https://naya-an-tech.github.io/</link><language>ko</language>
 <atom:link href="https://naya-an-tech.github.io/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 09 Dec 2026 00:00:00 GMT</lastBuildDate>
+<lastBuildDate>Wed, 09 Dec 2026 07:06:00 GMT</lastBuildDate>
 <item><title>분개장 합계가 맞아도 감사 조서는 틀릴 수 있다</title><description>원장과 제출 엑셀의 차이를 전표 단위로 추적하는 감사 하네스를 설계한다.</description>
 <link>https://naya-an-tech.github.io/audit-ledger-mcp-reconciliation</link><guid isPermaLink="true">https://naya-an-tech.github.io/audit-ledger-mcp-reconciliation</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
@@ -16,6 +16,14 @@
 <link>https://naya-an-tech.github.io/month-end-bank-reconciliation-harness</link><guid isPermaLink="true">https://naya-an-tech.github.io/month-end-bank-reconciliation-harness</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
 <category>MCP</category><category>기업재무</category><category>월결산</category><category>은행대사</category></item>
+<item><title>같은 회사의 EV/EBITDA가 6배와 8배로 갈리는 이유</title><description>공시 출처·재무 기간·조정 가정을 보존하는 유사회사 멀티플 표를 만든다.</description>
+<link>https://naya-an-tech.github.io/opendart-peer-multiple-sensitivity</link><guid isPermaLink="true">https://naya-an-tech.github.io/opendart-peer-multiple-sensitivity</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+<category>MCP</category><category>OpenDART</category><category>가치평가</category><category>FinanceToolkit</category></item>
+<item><title>프롬프트부터 하네스까지, AI에게 제대로 일 시키는 법</title><description>AI에게 반복되는 오류가 bothersome할 때, 단순한 프롬프트 Writing을 넘어 컨텍스트와 하네스 엔지니어링으로 AI의 작업 환경을 체계적으로 구축하는 실전 가이드입니다.</description>
+<link>https://naya-an-tech.github.io/prompt-to-harness-ai-engineering-guide</link><guid isPermaLink="true">https://naya-an-tech.github.io/prompt-to-harness-ai-engineering-guide</guid>
+<pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+<category>AI엔지니어링</category><category>프롬프트</category><category>하네스엔지니어링</category><category>바이브코딩</category></item>
 <item><title>제안요청서 2차 정정본이 오면 어떤 요구사항을 다시 검토할까?</title><description>공고 변경을 추적하는 표와 거래 로그 분석을 분리해 근거가 남는 컨설팅 하네스를 만든다.</description>
 <link>https://naya-an-tech.github.io/rfp-change-traceability-duckdb</link><guid isPermaLink="true">https://naya-an-tech.github.io/rfp-change-traceability-duckdb</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
