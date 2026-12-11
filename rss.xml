@@ -3,7 +3,11 @@
 <title>Ayaan(NaYa) Tech Blog</title><description>마주한 문제를 하나씩 풀며 세상을 배웁니다. 해결 과정에서 발견한 답과 새로운 질문을 기록하는 Problem Solver의 삶.</description>
 <link>https://naya-an-tech.github.io/</link><language>ko</language>
 <atom:link href="https://naya-an-tech.github.io/rss.xml" rel="self" type="application/rss+xml"/>
-<lastBuildDate>Wed, 09 Dec 2026 07:06:00 GMT</lastBuildDate>
+<lastBuildDate>Fri, 11 Dec 2026 07:26:00 GMT</lastBuildDate>
+<item><title>FDE의 에이전트 설계 실습, 승인 버튼을 두 번 눌러도 주문은 한 번만</title><description>주문 변경을 제안과 승인으로 나누고 SQLite에 세 요청을 재생합니다. 버전 충돌, 중복 승인, 외부 발송 결과 불명을 각각 다루는 방법을 설명합니다.</description>
+<link>https://naya-an-tech.github.io/fde-agent-approval-idempotency</link><guid isPermaLink="true">https://naya-an-tech.github.io/fde-agent-approval-idempotency</guid>
+<pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+<category>FDE</category><category>AX</category><category>SQLite</category><category>에이전트</category></item>
 <item><title>분개장 합계가 맞아도 감사 조서는 틀릴 수 있다</title><description>원장과 제출 엑셀의 차이를 전표 단위로 추적하는 감사 하네스를 설계한다.</description>
 <link>https://naya-an-tech.github.io/audit-ledger-mcp-reconciliation</link><guid isPermaLink="true">https://naya-an-tech.github.io/audit-ledger-mcp-reconciliation</guid>
 <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>

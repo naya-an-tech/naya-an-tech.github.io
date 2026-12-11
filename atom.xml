@@ -3,7 +3,11 @@
 <title>Ayaan(NaYa) Tech Blog</title><subtitle>마주한 문제를 하나씩 풀며 세상을 배웁니다. 해결 과정에서 발견한 답과 새로운 질문을 기록하는 Problem Solver의 삶.</subtitle>
 <id>https://naya-an-tech.github.io/</id><link href="https://naya-an-tech.github.io/" rel="alternate"/>
 <link href="https://naya-an-tech.github.io/atom.xml" rel="self" type="application/atom+xml"/>
-<updated>2026-12-09T07:06:00.000Z</updated><author><name>GiCheon Seong(Ayaan)</name><uri>https://naya-an-tech.github.io/profile</uri></author>
+<updated>2026-12-11T07:26:00.000Z</updated><author><name>GiCheon Seong(Ayaan)</name><uri>https://naya-an-tech.github.io/profile</uri></author>
+<entry><title>FDE의 에이전트 설계 실습, 승인 버튼을 두 번 눌러도 주문은 한 번만</title><link href="https://naya-an-tech.github.io/fde-agent-approval-idempotency"/><id>https://naya-an-tech.github.io/fde-agent-approval-idempotency</id>
+<updated>2026-12-11T07:26:00.000Z</updated><published>2026-12-11T00:00:00.000Z</published>
+<summary>주문 변경을 제안과 승인으로 나누고 SQLite에 세 요청을 재생합니다. 버전 충돌, 중복 승인, 외부 발송 결과 불명을 각각 다루는 방법을 설명합니다.</summary>
+<category term="FDE"/><category term="AX"/><category term="SQLite"/><category term="에이전트"/></entry>
 <entry><title>분개장 합계가 맞아도 감사 조서는 틀릴 수 있다</title><link href="https://naya-an-tech.github.io/audit-ledger-mcp-reconciliation"/><id>https://naya-an-tech.github.io/audit-ledger-mcp-reconciliation</id>
 <updated>2026-12-09T00:00:00.000Z</updated><published>2026-12-09T00:00:00.000Z</published>
 <summary>원장과 제출 엑셀의 차이를 전표 단위로 추적하는 감사 하네스를 설계한다.</summary>
